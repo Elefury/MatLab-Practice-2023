@@ -1,0 +1,103 @@
+uiopen('C:\Users\rusla\OneDrive\Изображения\Images\mini_2.jpg',1)
+imhist(mini_2);
+f1=imadd(mini,128);
+{Unrecognized function or variable 'mini'.
+} 
+f1=imadd(min,128);
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('min')" style="font-weight:bold">min</a>
+Not enough input arguments.
+} 
+f1=imadd(mini_2,128);
+imshow(f1);
+f1=imadd(mini,128);
+{Unrecognized function or variable 'mini'.
+} 
+f1=imadd(min,128);imshow(f1);
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('min')" style="font-weight:bold">min</a>
+Not enough input arguments.
+} 
+imshow(f1);
+imhist(f1);
+f1=imadd(mini_2,128);
+imhist(f1);
+imshow(f1);
+imhist(f1);
+imhist(f1);
+imhist(mini_2);
+f2=imadd(mini_2,64);
+imshow(f2);
+imhist(f2);
+f3=imadd(mini_2,32);
+f4=imadd(mini_2,16);
+f5=imadd(mini_2,8);
+f6=imadd(mini_2,4);
+f7=imadd(mini_2,2);
+imhist(f3);
+imshow(f2);
+imshow(f3);
+imshow(f4);
+imshow(f5);
+ imshow(f6);
+ imshow(f7);
+imhist(f4);
+ imhist(f5);
+imhist(f6);
+imhist(f7);
+imhist(f1);
+imshow(f1);
+SHizo  - шаблон с размерами исходного изображения
+ SHizo  - шаблон с размерами исходного изображения
+          ↑
+{Error: Invalid text character. Check for unsupported symbol, invisible character, or
+pasting of non-ASCII characters.
+} 
+SHizo  - шаблон с размерами исходного изображения
+ SHizo  - шаблон с размерами исходного изображения
+          ↑
+{Error: Invalid text character. Check for unsupported symbol, invisible character, or
+pasting of non-ASCII characters.
+} 
+SHizo  - шаблон с размерами исходного изображения k=128; %количество разрешенных уровней Pr=256/k; %промежуточная константа for i = 1:y           %Сканирование по строкам for j = 1:x           %Сканирование по столбцам SHizo(i,j)= Pr*round((mini_2(i,j)/Pr));  %присвоение end end
+ SHizo  - шаблон с размерами исходного изображения k=128; %количество разрешенных уровней Pr=256/k; %промежуточная константа for i = 1:y           %Сканирование по строкам for j = 1:x           %Сканирование по столбцам SHizo(i,j)= Pr*round((mini_2(i,j)/Pr));  %присвоение end end
+          ↑
+{Error: Invalid text character. Check for unsupported symbol, invisible character, or
+pasting of non-ASCII characters.
+} 
+SHizo  - шаблон с размерами исходного изображения
+ SHizo  - шаблон с размерами исходного изображения
+          ↑
+{Error: Invalid text character. Check for unsupported symbol, invisible character, or
+pasting of non-ASCII characters.
+} 
+SHizo(i,j)= 256*round((mini_2(i,j)/256));
+{Index in position 1 is invalid. Array indices must be positive integers or logical values.
+} 
+k=128; %количество разрешенных уровней
+Pr=256/k; %промежуточная константа
+for i = 1:y           %Сканирование по строкам
+    for j = 1:x           %Сканирование по столбцам
+        SHizo(i,j)= Pr*round((mini_2(i,j)/Pr));  %присвоение 
+    end
+end                      
+{Unrecognized function or variable 'y'.
+} 
+uiopen('C:\Users\rusla\OneDrive\Изображения\Images\йййй.jpeg',1)
+f1=imadd(x___,128);
+{Unrecognized function or variable 'x___'.
+} 
+f1=imadd(x____,128);
+128
+
+ans =
+
+   128
+
+q1=imadd(x__,128);
+{Unrecognized function or variable 'x__'.
+} 
+q1=imadd(x,128);
+q1=imadd(x,10000);
+q1=imadd(x,100000000);
+q2=imadd(x,214214214214214);
+save e
+quit

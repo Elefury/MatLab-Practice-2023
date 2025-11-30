@@ -1,0 +1,59 @@
+uiopen('C:\Users\rusla\OneDrive\Рабочий стол\MathLab - images\task3\19.tiff',1)
+colors=[];
+for i = 1:y
+for j = 1:x
+check=1;           
+	c=x19(i,j)
+		for k = 1:numel(colors)
+		if (colors(k)==c)
+		check=0; 
+break;
+end
+end
+		if (check==1) 
+		colors(end+1)=c;
+		end
+end
+end 
+{Unrecognized function or variable 'y'.
+} 
+
+x=2048
+
+x =
+
+        2048
+
+y=1280
+
+y =
+
+        1280
+
+colors=[];
+for i = 1:y
+for j = 1:x
+check=1;           
+	c=x19(i,j);
+		for k = 1:numel(colors)
+		if (colors(k)==c)
+		check=0; 
+break;
+end
+end
+		if (check==1) 
+		colors(end+1)=c;
+		end
+end
+end
+total=nomel(colors)
+{Unrecognized function or variable 'nomel'.
+} 
+total=numel(colors)
+
+total =
+
+     7
+
+save 3
+quit

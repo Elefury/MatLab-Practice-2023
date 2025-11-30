@@ -1,0 +1,70 @@
+[Warning: No Image Acquisition adaptors found. To install Hardware Support Packages, use
+<a href="matlab: imaq.internal.Utility.supportPackageInstaller">Add-On Explorer</a>.
+For more information on which support packages to install, click <a href="matlab: helpview(fullfile(docroot,'imaq','imaq_ug.map'),'suppkgs');">here</a>.] 
+histogram(mini_2)
+
+diary RESULTS.txt;
+f=imread('mini_2.jpg');
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('imread>get_full_filename', 'E:\MATLAB\R2021b\toolbox\matlab\imagesci\imread.m', 569)" style="font-weight:bold">imread>get_full_filename</a> (<a href="matlab: opentoline('E:\MATLAB\R2021b\toolbox\matlab\imagesci\imread.m',569,0)">line 569</a>)
+File "mini_2.jpg" does not exist.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('imread', 'E:\MATLAB\R2021b\toolbox\matlab\imagesci\imread.m', 371)" style="font-weight:bold">imread</a> (<a href="matlab: opentoline('E:\MATLAB\R2021b\toolbox\matlab\imagesci\imread.m',371,0)">line 371</a>)
+    fullname = get_full_filename(filename);
+} 
+uiopen('C:\Users\rusla\OneDrive\Изображения\Images\mini_2.jpg',1)
+imshow(mini_2);
+f1=imresize(mini_2,1/2);
+f2=imresize(mini_2,1/4);
+f3=imresize(mini_2,1/8);
+f3=imresize(mini_2,1/16);
+f3=imresize(mini_2,1/8);
+
+f4=imresize(mini_2,1/16);
+f5=imresize(mini_2,1/32);
+imshow(f1);
+imshow(f2);
+imshow(mini_2);
+uiopen('C:\Users\rusla\OneDrive\Рабочий стол\MathLab - images\f1.fig',1)
+imhist(mini_2);
+imhist(f1);
+imshow(f2);
+imhist(f2);
+imshow(f3);
+imhist(f3);
+imshow(f4);
+imhist(f4);
+imshow(f5);
+imhist(f5);
+g1=imresize(f1,2);
+g2=imresize(f1,4);
+g3=imresize(f1,8);
+g4=imresize(f1,16);
+g5=imresize(f1,32);
+ g2=imresize(f2,4);
+ g3=imresize(f3,8);
+ g4=imresize(f4,16);
+ g5=imresize(f5,32);
+imshow(g5);
+imhist(g1);
+imhist(g2);
+imhist(g3);
+ imhist(g3);
+imhist(g4);
+imhist(mini_2);
+imhist(g1);
+imhist(g1);
+imhist(g5);
+imhist(g5);
+imshow(mini_2);
+imhist(mini_2);
+ imhist(g1);
+imhist(g2);
+ imhist(g3);
+imhist(g3);
+imhist(g2);
+imhist(g2);
+imhist(g4);
+imhist(g4);
+imhist(g5);
+save w
+quit
